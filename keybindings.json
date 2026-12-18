@@ -86,6 +86,11 @@
         "when": "terminalFocus"
     },
     {
+        "key": "cmd+x",
+        "command": "workbench.action.closeActiveEditor",
+        "when": "editorFocus"
+    },
+    {
         "key": "cmd+down",
         "command": "-explorer.openAndPassFocus"
     }

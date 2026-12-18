@@ -37,4 +37,5 @@ Removes the symlink (only if it points at this repo) and restores the most recen
 | Cmd+N | Terminal | New terminal |
 | Cmd+J / Cmd+K | Terminal | Next / previous terminal |
 | Cmd+X | Terminal | Close current terminal |
+| Cmd+X | Editor | Close current file (use Vim `dd` to cut) |
 | Shift+Enter | Terminal | Insert newline |
